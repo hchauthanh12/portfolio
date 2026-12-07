@@ -50,6 +50,21 @@ em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; color: va
 .orbit i:nth-child(1) { transform: rotateY(62deg); }
 .orbit i:nth-child(2) { transform: rotateX(62deg); }
 .orbit i:nth-child(3) { transform: rotateZ(55deg) rotateX(62deg); }
+.installation { grid-template-rows: 1fr auto; row-gap: 2rem; }
+.stage { touch-action: pan-y pinch-zoom; user-select: none; }
+.portrait { backface-visibility: hidden; }
+.orbit { margin-bottom: 3rem; }
+.photo-controls:not([hidden]) {
+  display: inline-flex; align-items: center; gap: .35rem; z-index: 1;
+  border: 1px solid var(--line); border-radius: 2rem; background: var(--panel);
+}
+.photo-controls button {
+  width: 44px; height: 44px; display: grid; place-content: center;
+  border: 0; border-radius: 50%; background: transparent; color: var(--ink);
+  font: 1.65rem/1 Arial, sans-serif;
+}
+.photo-controls button:hover { background: #302a41; }
+.photo-count { font-size: .88rem; font-variant-numeric: tabular-nums; }
 .section { border-top: 1px solid var(--line); padding-block: clamp(3rem,6vw,6rem); }
 .heading, .contactrow, footer { justify-content: space-between; gap: 1rem; }
 .heading { margin-bottom: 2rem; align-items: baseline; }
@@ -124,6 +139,3 @@ footer { padding-block: 1.5rem; color: var(--muted); font-size: .9rem; }
 .contactlinks .channels { margin-block: .6rem .2rem; }
 .contactlinks .channel { color: #30233d; border-color: #9183a9; text-decoration: none; }
 .contactlinks .channel:hover { background: #c2b2e2; }
-.personal-photos { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .9rem; margin: 2rem 0 1.3rem; }
-.personal-photos img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
-.personal-photos img:last-child { transform: translateY(1.1rem); }
