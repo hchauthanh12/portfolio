@@ -114,3 +114,16 @@ footer { padding-block: 1.5rem; color: var(--muted); font-size: .9rem; }
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior: auto; }.stage { transition: none; }
 }
+
+.channels { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.channel {
+  display: inline-flex; align-items: center; min-height: 44px; padding: .36rem .95rem;
+  border: 1px solid #575264; border-radius: 999px; color: #e2d7ff; font-size: .93rem;
+}
+.channel:hover { border-color: var(--accent); background: #302a41; color: white; }
+.contactlinks .channels { margin-block: .6rem .2rem; }
+.contactlinks .channel { color: #30233d; border-color: #9183a9; text-decoration: none; }
+.contactlinks .channel:hover { background: #c2b2e2; }
+.personal-photos { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .9rem; margin: 2rem 0 1.3rem; }
+.personal-photos img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+.personal-photos img:last-child { transform: translateY(1.1rem); }
