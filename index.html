@@ -4,57 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101118">
-  <meta name="description" content="Portfolio Nguyễn Hải Anh. Kinh nghiệm Digital Marketing và AI Content tại Fulcrum, Xanh Coffee và An Hội An Cà Phê.">
+  <meta name="description" content="Portfolio Nguyễn Hải Anh. Kinh nghiệm Digital Marketing và AI Content tại Fulcrum, Xanh Coffee và An Hội An Cà Phê." data-i18n-content="description">
   <title>Nguyễn Hải Anh | Digital Marketing & AI Content</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body id="top">
-<a class="skip" href="#main">Đến nội dung chính</a>
+<a class="skip" href="#main"><span data-i18n="skip">Đến nội dung chính</span></a>
 <header class="wrap nav">
-  <a href="#top" class="brand" aria-label="Hải Anh, đầu trang"><span class="brandmark" aria-hidden="true">a</span> Hải Anh</a>
-  <nav aria-label="Điều hướng chính"><a href="#work">Kinh nghiệm</a><a href="#profile">Hồ sơ</a><a href="#contact">Liên hệ</a></nav>
-  <a class="cv" href="assets/Nguyen-Hai-Anh-CV.pdf" download>Tải CV <span>PDF</span></a>
+  <a href="#top" class="brand" aria-label="Hải Anh, đầu trang" data-i18n-aria-label="brand"><span class="brandmark" aria-hidden="true">a</span> Hải Anh</a>
+  <nav aria-label="Điều hướng chính" data-i18n-aria-label="navigation"><a href="#work"><span data-i18n="navWork">Kinh nghiệm</span></a><a href="#profile"><span data-i18n="navProfile">Hồ sơ</span></a><a href="#contact"><span data-i18n="navContact">Liên hệ</span></a></nav>
+  <a class="cv" href="assets/Nguyen-Hai-Anh-CV.pdf" download><span data-i18n="cv" class="cv-label">Tải CV</span> <span>PDF</span></a>
+  <div class="language-switch" role="group" aria-label="Ngôn ngữ" data-i18n-aria-label="languagesLabel" hidden>
+    <button type="button" lang="vi" data-language="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button>
+    <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="false">EN</button>
+  </div>
 </header>
 <main id="main">
 <section class="wrap hero">
   <div class="intro">
     <p class="eyebrow"><i></i> Digital Marketing &amp; AI Content</p>
     <h1>Nguyễn<br><em>Hải Anh.</em></h1>
-    <p class="lede">Từ nội dung cho quán cà phê đến chiến dịch giới thiệu khóa học AI, mình tìm cách đưa đúng thông điệp đến đúng người xem.</p>
-    <a class="primary" href="#work">Xem kinh nghiệm</a>
+    <p class="lede"><span data-i18n="heroIntro">Từ nội dung cho quán cà phê đến chiến dịch giới thiệu khóa học AI, mình tìm cách đưa đúng thông điệp đến đúng người xem.</span></p>
+    <a class="primary" href="#work"><span data-i18n="heroAction">Xem kinh nghiệm</span></a>
   </div>
-  <figure class="installation" aria-label="Album chân dung Nguyễn Hải Anh">
+  <figure class="installation" aria-label="Album chân dung Nguyễn Hải Anh" data-i18n-aria-label="album">
     <div class="stage">
       <div class="underlay back"></div><div class="underlay middle"></div>
       <div class="portrait">
-        <img src="assets/hai-anh.jpg" alt="Hải Anh trong bộ vest đen" draggable="false" fetchpriority="high">
-        <div class="photofoot">Hải Anh<span>Hà Nội, VN</span></div>
+        <img src="assets/hai-anh.jpg" alt="Hải Anh trong bộ vest đen" data-i18n-alt="portraitSuit" draggable="false" fetchpriority="high">
+        <div class="photofoot">Hải Anh<span data-i18n="photoLocation">Hà Nội, VN</span></div>
       </div>
       <div class="portrait" hidden>
-        <img src="assets/hai-anh-gallery.webp" alt="Hải Anh đứng trên cầu thang trong phòng trưng bày" draggable="false">
+        <img src="assets/hai-anh-gallery.webp" alt="Hải Anh đứng trên cầu thang trong phòng trưng bày" data-i18n-alt="portraitGallery" draggable="false">
       </div>
       <div class="portrait" hidden>
-        <img src="assets/hai-anh-chess.webp" alt="Hải Anh bên bàn cờ trong bộ ảnh Check Mate" draggable="false">
+        <img src="assets/hai-anh-chess.webp" alt="Hải Anh bên bàn cờ trong bộ ảnh Check Mate" data-i18n-alt="portraitChess" draggable="false">
       </div>
     </div>
     <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
     <figcaption class="photo-controls" hidden>
-      <button type="button" data-step="-1" aria-label="Ảnh trước">‹</button>
+      <button type="button" data-step="-1" aria-label="Ảnh trước" data-i18n-aria-label="previousPhoto">‹</button>
       <span class="photo-count" aria-live="polite" aria-atomic="true">Ảnh 1 / 3</span>
-      <button type="button" data-step="1" aria-label="Ảnh tiếp theo">›</button>
+      <button type="button" data-step="1" aria-label="Ảnh tiếp theo" data-i18n-aria-label="nextPhoto">›</button>
     </figcaption>
   </figure>
 </section>
 <section class="wrap section" id="work">
-  <div class="heading"><h2>Kinh nghiệm<span>.</span></h2><p>Giáo dục AI &amp; F&B</p></div>
+  <div class="heading"><h2><span data-i18n="navWork">Kinh nghiệm</span><span>.</span></h2><p><span data-i18n="sectors">Giáo dục AI &amp; F&B</span></p></div>
   <article class="feature">
     <div class="feature-art" aria-hidden="true"><div class="sheets"><i></i><i></i><i></i><i></i><i></i></div><b>Fulcrum</b></div>
-    <div class="feature-text"><p class="eyebrow"><i></i> Vai trò hiện tại</p><h3>Fulcrum</h3><p class="role">Digital Marketing &amp; AI Content Specialist</p>
-    <p>Mình phụ trách nội dung giới thiệu khóa học, ứng dụng, AI Automation Bootcamp và giải pháp AI Agent. Cùng một chủ đề, mình điều chỉnh cách viết cho từng kênh, từ nhóm Zalo đến video YouTube.</p>
-    <details><summary>Phạm vi công việc</summary><ul><li>Lập kế hoạch và đăng nội dung trên Facebook, Facebook Groups, Zalo, TikTok và YouTube.</li><li>Hỗ trợ quảng cáo số, xây dựng kế hoạch nội dung, hình ảnh và video với AI.</li><li>Dùng OpenAI Codex, Claude, Google Veo và Vbee để nghiên cứu, lên ý tưởng và sản xuất nội dung đa phương tiện. Giải đáp thắc mắc của khách hàng.</li></ul></details>
-    <div class="channels" role="group" aria-label="Kênh của Fulcrum">
+    <div class="feature-text"><p class="eyebrow"><i></i> <span data-i18n="currentRole">Vai trò hiện tại</span></p><h3>Fulcrum</h3><p class="role">Digital Marketing &amp; AI Content Specialist</p>
+    <p><span data-i18n="fulcrumIntro">Mình phụ trách nội dung giới thiệu khóa học, ứng dụng, AI Automation Bootcamp và giải pháp AI Agent. Cùng một chủ đề, mình điều chỉnh cách viết cho từng kênh, từ nhóm Zalo đến video YouTube.</span></p>
+    <details><summary><span data-i18n="responsibilities">Phạm vi công việc</span></summary><ul><li><span data-i18n="fulcrumPublishing">Lập kế hoạch và đăng nội dung trên Facebook, Facebook Groups, Zalo, TikTok và YouTube.</span></li><li><span data-i18n="fulcrumAds">Hỗ trợ quảng cáo số, xây dựng kế hoạch nội dung, hình ảnh và video với AI.</span></li><li><span data-i18n="fulcrumTools">Dùng OpenAI Codex, Claude, Google Veo và Vbee để nghiên cứu, lên ý tưởng và sản xuất nội dung đa phương tiện. Giải đáp thắc mắc của khách hàng.</span></li></ul></details>
+    <div class="channels" role="group" aria-label="Kênh của Fulcrum" data-i18n-aria-label="channels0">
 <a class="channel" href="https://fulcrum.vn/" aria-label="Website · Fulcrum" target="_blank" rel="noopener noreferrer">Website</a>
 <a class="channel" href="https://www.facebook.com/FulcrumVN" aria-label="Facebook · Fulcrum" target="_blank" rel="noopener noreferrer">Facebook</a>
 <a class="channel" href="https://www.tiktok.com/@fulcrumvn" aria-label="TikTok · Fulcrum" target="_blank" rel="noopener noreferrer">TikTok</a>
@@ -62,35 +67,35 @@
 </div></div>
   </article>
   <div class="cards">
-    <article class="case"><div class="pic"><img src="assets/xanh-interior.jpg" loading="lazy" alt="Không gian bên trong Xanh Coffee"></div>
-    <div class="case-body"><small>Sài Đồng, Hà Nội · 2026</small><h3>Xanh Coffee</h3><p class="role">Marketing Executive / Marketing Project</p><p>Mình lên kế hoạch theo tháng và mùa, từ lịch nội dung fanpage đến chương trình khai trương, lễ hội và ưu đãi tại quán.</p>
-    <details><summary>Phạm vi công việc</summary><ul><li>Xây dựng concept, lịch triển khai, caption, hình ảnh và video.</li><li>Nghiên cứu và triển khai TikTok Ads, Google Ads, theo dõi ngân sách và khu vực mục tiêu để đề xuất điều chỉnh.</li><li>Nghiên cứu Google Business Profile để tiếp cận khách quanh Sài Đồng. Xây dựng website giới thiệu quán và tìm hiểu tính năng đặt đồ trực tuyến.</li></ul></details>
-    <div class="channels" role="group" aria-label="Kênh của Xanh Coffee">
+    <article class="case"><div class="pic"><img src="assets/xanh-interior.jpg" loading="lazy" alt="Không gian bên trong Xanh Coffee" data-i18n-alt="xanhPhoto"></div>
+    <div class="case-body"><small><span data-i18n="xanhDates">Sài Đồng, Hà Nội · 2026</span></small><h3>Xanh Coffee</h3><p class="role"><span data-i18n="xanhRole">Marketing Executive / Marketing Project</span></p><p><span data-i18n="xanhIntro">Mình lên kế hoạch theo tháng và mùa, từ lịch nội dung fanpage đến chương trình khai trương, lễ hội và ưu đãi tại quán.</span></p>
+    <details><summary><span data-i18n="responsibilities">Phạm vi công việc</span></summary><ul><li><span data-i18n="xanhCreative">Xây dựng concept, lịch triển khai, caption, hình ảnh và video.</span></li><li><span data-i18n="xanhAds">Nghiên cứu và triển khai TikTok Ads, Google Ads, theo dõi ngân sách và khu vực mục tiêu để đề xuất điều chỉnh.</span></li><li><span data-i18n="xanhWeb">Nghiên cứu Google Business Profile để tiếp cận khách quanh Sài Đồng. Xây dựng website giới thiệu quán và tìm hiểu tính năng đặt đồ trực tuyến.</span></li></ul></details>
+    <div class="channels" role="group" aria-label="Kênh của Xanh Coffee" data-i18n-aria-label="channels1">
 <a class="channel" href="https://hchauthanh12.github.io/Xanh-Coffee/" aria-label="Website · Xanh Coffee" target="_blank" rel="noopener noreferrer">Website</a>
 <a class="channel" href="https://www.facebook.com/profile.php?id=61591554389411" aria-label="Facebook · Xanh Coffee" target="_blank" rel="noopener noreferrer">Facebook</a>
 <a class="channel" href="https://www.tiktok.com/@xanh.coffee1" aria-label="TikTok · Xanh Coffee" target="_blank" rel="noopener noreferrer">TikTok</a>
 </div></div></article>
-    <article class="case"><div class="pic"><img src="assets/an-space.jpg" loading="lazy" alt="Mặt tiền An Hội An Cà Phê tại Đông Anh"></div>
-    <div class="case-body"><small>Đông Anh, Hà Nội · 2025–2026</small><h3>An Hội An Cà Phê</h3><p class="role">Marketing / Content</p><p>Mình viết bài, làm hình ảnh và video ngắn cho Facebook và TikTok, xoay quanh các đêm acoustic, sự kiện theo mùa và hoạt động tại quán.</p>
-    <details><summary>Phạm vi công việc</summary><ul><li>Đề xuất ý tưởng hình ảnh cho poster và thực đơn.</li><li>Theo dõi tương tác và phản hồi của khách để điều chỉnh nội dung.</li><li>Hỗ trợ lập ngân sách và lịch triển khai chiến dịch.</li></ul></details>
-    <div class="channels" role="group" aria-label="Kênh của An Hội An Cà Phê">
+    <article class="case"><div class="pic"><img src="assets/an-space.jpg" loading="lazy" alt="Mặt tiền An Hội An Cà Phê tại Đông Anh" data-i18n-alt="anPhoto"></div>
+    <div class="case-body"><small><span data-i18n="anDates">Đông Anh, Hà Nội · 2025–2026</span></small><h3>An Hội An Cà Phê</h3><p class="role">Marketing / Content</p><p><span data-i18n="anIntro">Mình viết bài, làm hình ảnh và video ngắn cho Facebook và TikTok, xoay quanh các đêm acoustic, sự kiện theo mùa và hoạt động tại quán.</span></p>
+    <details><summary><span data-i18n="responsibilities">Phạm vi công việc</span></summary><ul><li><span data-i18n="anDesign">Đề xuất ý tưởng hình ảnh cho poster và thực đơn.</span></li><li><span data-i18n="anFeedback">Theo dõi tương tác và phản hồi của khách để điều chỉnh nội dung.</span></li><li><span data-i18n="anPlanning">Hỗ trợ lập ngân sách và lịch triển khai chiến dịch.</span></li></ul></details>
+    <div class="channels" role="group" aria-label="Kênh của An Hội An Cà Phê" data-i18n-aria-label="channels2">
 <a class="channel" href="https://www.facebook.com/profile.php?id=61569662336602" aria-label="Facebook · An Hội An Cà Phê" target="_blank" rel="noopener noreferrer">Facebook</a>
 <a class="channel" href="https://www.tiktok.com/@anhoiancfdonganh" aria-label="TikTok · An Hội An Cà Phê" target="_blank" rel="noopener noreferrer">TikTok</a>
 </div></div></article>
   </div>
 </section>
 <section class="wrap section profile" id="profile">
-  <div><h2>Hồ sơ<span>.</span></h2><p class="bio">Mình học Khoa học Máy tính và có hai năm kinh nghiệm marketing, quảng cáo trong lĩnh vực giáo dục AI và F&B.</p><p>Mục tiêu tiếp theo của mình là vị trí <strong>Ads Quality Rater – Vietnamese</strong> tại Welo Data, nơi mình có thể vận dụng tiếng Việt, kỹ năng nghiên cứu trực tuyến và kinh nghiệm quảng cáo để đánh giá mức độ liên quan của quảng cáo.</p></div>
-  <dl><dt>Nội dung &amp; quảng cáo</dt><dd>Chiến lược nội dung, copywriting, lập kế hoạch chiến dịch, nhắm đối tượng, Facebook Ads, TikTok Ads và Google Ads cơ bản.</dd>
-  <dt>AI &amp; công nghệ</dt><dd>OpenAI Codex, Claude, Google Veo, Vbee, Canva, viết prompt, sản xuất video và quản lý website.</dd>
-  <dt>Nghiên cứu</dt><dd>Nghiên cứu trực tuyến, mức độ liên quan của kết quả tìm kiếm, Google Business Profile và chăm sóc khách hàng.</dd>
-  <dt>Học vấn</dt><dd>Khoa học Máy tính · Đại học CMC<br>2024–2027 (dự kiến tốt nghiệp)</dd>
-  <dt>Ngôn ngữ</dt><dd>Tiếng Việt bản ngữ · IELTS 5.5 overall<br>Writing 6.0 · Speaking 6.5</dd></dl>
+  <div><h2><span data-i18n="navProfile">Hồ sơ</span><span>.</span></h2><p class="bio"><span data-i18n="bio">Mình học Khoa học Máy tính và có hai năm kinh nghiệm marketing, quảng cáo trong lĩnh vực giáo dục AI và F&B.</span></p><p><span data-i18n="goalBefore">Mục tiêu tiếp theo của mình là vị trí </span><strong>Ads Quality Rater – Vietnamese</strong> <span data-i18n="goalAfter"> tại Welo Data, nơi mình có thể vận dụng tiếng Việt, kỹ năng nghiên cứu trực tuyến và kinh nghiệm quảng cáo để đánh giá mức độ liên quan của quảng cáo.</span></p></div>
+  <dl><dt><span data-i18n="contentLabel">Nội dung &amp; quảng cáo</span></dt><dd><span data-i18n="contentSkills">Chiến lược nội dung, copywriting, lập kế hoạch chiến dịch, nhắm đối tượng, Facebook Ads, TikTok Ads và Google Ads cơ bản.</span></dd>
+  <dt><span data-i18n="techLabel">AI &amp; công nghệ</span></dt><dd><span data-i18n="techSkills">OpenAI Codex, Claude, Google Veo, Vbee, Canva, viết prompt, sản xuất video và quản lý website.</span></dd>
+  <dt><span data-i18n="researchLabel">Nghiên cứu</span></dt><dd><span data-i18n="researchSkills">Nghiên cứu trực tuyến, mức độ liên quan của kết quả tìm kiếm, Google Business Profile và chăm sóc khách hàng.</span></dd>
+  <dt><span data-i18n="educationLabel">Học vấn</span></dt><dd><span data-i18n="degree">Khoa học Máy tính · Đại học CMC</span><br><span data-i18n="graduation">2024–2027 (dự kiến tốt nghiệp)</span></dd>
+  <dt><span data-i18n="languagesLabel">Ngôn ngữ</span></dt><dd><span data-i18n="languageSkills">Tiếng Việt bản ngữ · IELTS 5.5 overall</span><br>Writing 6.0 · Speaking 6.5</dd></dl>
 </section>
-<section class="contact" id="contact"><div class="wrap contactrow"><div><p class="eyebrow">Liên hệ công việc</p><h2>Kết nối với <em>mình.</em></h2><p>Hà Nội · Làm việc từ xa 4–8 giờ/ngày, lịch linh hoạt.</p></div><div class="contactlinks"><a href="mailto:anhhnk8cpascal@gmail.com">anhhnk8cpascal@gmail.com</a><a href="tel:+84963972711">+84 963 972 711</a><div class="channels" role="group" aria-label="Kênh của Nguyễn Hải Anh">
-<a class="channel" href="https://www.facebook.com/haianhsuplo/" aria-label="Facebook cá nhân · Nguyễn Hải Anh" target="_blank" rel="noopener noreferrer">Facebook cá nhân</a>
-<a class="channel" href="https://www.tiktok.com/@haianhnguyen_suplo" aria-label="TikTok cá nhân · Nguyễn Hải Anh" target="_blank" rel="noopener noreferrer">TikTok cá nhân</a>
+<section class="contact" id="contact"><div class="wrap contactrow"><div><p class="eyebrow"><span data-i18n="contactEyebrow">Liên hệ công việc</span></p><h2><span data-i18n="contactTitle">Kết nối với </span><em><span data-i18n="contactEmphasis">mình.</span></em></h2><p><span data-i18n="availability">Hà Nội · Làm việc từ xa 4–8 giờ/ngày, lịch linh hoạt.</span></p></div><div class="contactlinks"><a href="mailto:anhhnk8cpascal@gmail.com">anhhnk8cpascal@gmail.com</a><a href="tel:+84963972711">+84 963 972 711</a><div class="channels" role="group" aria-label="Kênh của Nguyễn Hải Anh" data-i18n-aria-label="channels3">
+<a class="channel" href="https://www.facebook.com/haianhsuplo/" aria-label="Facebook cá nhân · Nguyễn Hải Anh" data-i18n-aria-label="facebookLabel" target="_blank" rel="noopener noreferrer"><span data-i18n="facebookPersonal">Facebook cá nhân</span></a>
+<a class="channel" href="https://www.tiktok.com/@haianhnguyen_suplo" aria-label="TikTok cá nhân · Nguyễn Hải Anh" data-i18n-aria-label="tiktokLabel" target="_blank" rel="noopener noreferrer"><span data-i18n="tiktokPersonal">TikTok cá nhân</span></a>
 </div>
-<button id="copy-email" type="button">Sao chép email</button><span id="status" role="status"></span></div></div></section>
-</main><footer class="wrap"><span>Nguyễn Hải Anh</span><a href="#top">Về đầu trang</a></footer>
+<button id="copy-email" type="button"><span data-i18n="copyEmail">Sao chép email</span></button><span id="status" role="status"></span></div></div></section>
+</main><footer class="wrap"><span>Nguyễn Hải Anh</span><a href="#top"><span data-i18n="backTop">Về đầu trang</span></a></footer>
 </body></html>

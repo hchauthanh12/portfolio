@@ -24,6 +24,59 @@ const count = controls.querySelector(".photo-count");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let selected = 0;
 let gesture = null;
+let language = "vi";
+let emailFeedback = null;
+const languageSwitch = document.querySelector(".language-switch");
+const languageButtons = languageSwitch.querySelectorAll("[data-language]");
+const languageKey = "portfolio-language";
+const translatedAttributes = ["aria-label", "alt", "content"];
+
+function translate(key) {
+  return portfolioTranslations[key][language];
+}
+
+function updatePhotoCount() {
+  count.textContent = translate("photoCount")
+    .replace("{current}", selected + 1)
+    .replace("{total}", slides.length);
+}
+
+function setLanguage(nextLanguage) {
+  language = nextLanguage === "en" ? "en" : "vi";
+  document.documentElement.lang = language;
+  for (const element of document.querySelectorAll("[data-i18n]")) {
+    element.textContent = translate(element.dataset.i18n);
+  }
+  for (const attribute of translatedAttributes) {
+    const marker = "data-i18n-" + attribute;
+    for (const element of document.querySelectorAll("[" + marker + "]")) {
+      element.setAttribute(attribute, translate(element.getAttribute(marker)));
+    }
+  }
+  for (const button of languageButtons) {
+    button.setAttribute("aria-pressed", String(button.dataset.language === language));
+  }
+  updatePhotoCount();
+  if (emailFeedback) document.querySelector("#status").textContent = translate(emailFeedback);
+}
+
+try {
+  language = localStorage.getItem(languageKey);
+} catch {
+  // The switch still works when storage is unavailable.
+}
+setLanguage(language);
+languageSwitch.hidden = false;
+for (const button of languageButtons) {
+  button.addEventListener("click", () => {
+    setLanguage(button.dataset.language);
+    try {
+      localStorage.setItem(languageKey, language);
+    } catch {
+      // The current page retains its language.
+    }
+  });
+}
 
 function changePhoto(step) {
   const previous = slides[selected];
@@ -35,7 +88,7 @@ function changePhoto(step) {
     card.hidden = card !== current;
     card.setAttribute("aria-hidden", String(card !== current));
   }
-  count.textContent = "Ảnh " + (selected + 1) + " / " + slides.length;
+  updatePhotoCount();
   if (reducedMotion.matches) return;
 
   previous.hidden = false;
@@ -94,8 +147,9 @@ document.querySelector("#copy-email").addEventListener("click", async () => {
   const status = document.querySelector("#status");
   try {
     await navigator.clipboard.writeText(address);
-    status.textContent = "Đã sao chép email.";
+    emailFeedback = "emailCopied";
   } catch {
-    status.textContent = "Bạn có thể sao chép địa chỉ ở dòng email phía trên.";
+    emailFeedback = "emailFallback";
   }
+  status.textContent = translate(emailFeedback);
 });
